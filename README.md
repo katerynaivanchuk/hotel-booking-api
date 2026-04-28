@@ -57,6 +57,10 @@ Swagger is available at:
 ```
 http://localhost:8080/swagger-ui.html
 ```
+## 📸 API Preview
+
+![Swagger UI](images/swagger.png)
+
 
 ## 🧠 Notes
 
